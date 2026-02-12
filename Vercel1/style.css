@@ -1,0 +1,52 @@
+body{
+    justify-content: center;
+    background-color: rgb(209, 185, 185);
+}
+
+
+.main{
+    text-align: center;
+width: 300px;
+margin: 0 auto;
+padding: 20px;
+    background-color: #72a072;
+    /* background: green; */
+    border-radius: 2rem;
+    margin-top: 220px;
+    
+}
+
+input{
+    height: 30px;
+    width: 170px;
+    border-radius: 1rem;
+    text-align: center;
+}
+
+.addbtn{
+     height: 30px;
+    width: 100px;
+    border-radius: 1rem;
+    text-align: center;
+    cursor: pointer;
+    color: green;
+}
+
+.removeBtn{
+     height: 30px;
+    width: 100px;
+    border-radius: 1rem;
+    text-align: center;
+    cursor: pointer;
+    background: red;
+    color: wheat;
+    padding: 10px;
+    font-size: medium;
+}
+
+.parent{
+    text-align: center;
+    /* background-color: antiquewhite; */
+    font-size: medium;
+    border-radius: 1rem;
+}
