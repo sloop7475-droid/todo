@@ -8,6 +8,9 @@ const deleteTodo=(button)=>{
     button.closest(".parent").remove();
 }
 
+const s=90;
+
+s=999;
 
 form.addEventListener("submit",(e)=>{
     e.preventDefault();
